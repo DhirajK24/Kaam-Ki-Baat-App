@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# Node / Frontend
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# OS / IDE / Local Agent Skills
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
