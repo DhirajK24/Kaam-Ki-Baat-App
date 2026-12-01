@@ -20,5 +20,6 @@
 - [x] `docs/DEMO_SCRIPT.md` (under 3 minutes)
 - [x] `docs/PITCH_DECK_CONTENT.md` (8 slides, selectable text)
 - [x] `docs/TEST_REPORT.md`
-- [ ] Record 3-minute YouTube demo video & export 8-slide PDF pitch deck
-- [ ] Replace `<repository-url>` and demo video placeholder links before final portal submission
+- [x] Record 3-minute YouTube demo video (https://youtu.be/2q4Bp305ZGA?si=M-vbKGB7Dd5UVpFL)
+- [ ] Export 8-slide PDF pitch deck from `docs/PITCH_DECK_CONTENT.md`
+- [x] Replace `<repository-url>` and demo video placeholder links in `README.md`

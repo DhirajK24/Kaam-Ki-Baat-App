@@ -140,11 +140,11 @@ npm run test:e2e
 
 ---
 
-## Submission Links (Placeholders)
+## Submission Links
 
 - **Repository URL:** https://github.com/DhirajK24/Kaam-Ki-Baat-App-.git
-- **Demo Video (YouTube, < 3 min):** `<demo-video-url>`
-- **Live URL (if hosted):** `<live-deployment-url>`
+- **Demo Video (YouTube, < 3 min):** https://youtu.be/2q4Bp305ZGA?si=M-vbKGB7Dd5UVpFL
+- **Live URL (if hosted):** `<live-deployment-url>` (local Docker verification on `http://localhost:3000`)
 
 ---
 
